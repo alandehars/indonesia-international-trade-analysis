@@ -1,0 +1,5 @@
+/.research/
+/.codex-finalizer/
+__pycache__/
+node_modules/
+~$*

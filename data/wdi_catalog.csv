@@ -1,0 +1,18 @@
+indicator_id,original_title,official_api,retrieved_date
+BN.CAB.XOKA.GD.ZS,Current account balance (% of GDP),https://api.worldbank.org/v2/country/IDN/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2020:2025,2026-12-03
+FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",https://api.worldbank.org/v2/country/IDN/indicator/FP.CPI.TOTL.ZG?format=json&date=2020:2025,2026-12-03
+NE.EXP.GNFS.KN,Exports of goods and services (constant LCU),https://api.worldbank.org/v2/country/IDN/indicator/NE.EXP.GNFS.KN?format=json&date=2020:2025,2026-12-03
+NE.EXP.GNFS.ZS,Exports of goods and services (% of GDP),https://api.worldbank.org/v2/country/IDN/indicator/NE.EXP.GNFS.ZS?format=json&date=2020:2025,2026-12-03
+NE.IMP.GNFS.KN,Imports of goods and services (constant LCU),https://api.worldbank.org/v2/country/IDN/indicator/NE.IMP.GNFS.KN?format=json&date=2020:2025,2026-12-03
+NE.IMP.GNFS.ZS,Imports of goods and services (% of GDP),https://api.worldbank.org/v2/country/IDN/indicator/NE.IMP.GNFS.ZS?format=json&date=2020:2025,2026-12-03
+NE.TRD.GNFS.ZS,Trade (% of GDP),https://api.worldbank.org/v2/country/IDN/indicator/NE.TRD.GNFS.ZS?format=json&date=2020:2025,2026-12-03
+NY.GDP.MKTP.CD,GDP (current US$),https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.CD?format=json&date=2020:2025,2026-12-03
+NY.GDP.MKTP.KD.ZG,GDP growth (annual %),https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2020:2025,2026-12-03
+NY.GDP.MKTP.KN,GDP (constant LCU),https://api.worldbank.org/v2/country/IDN/indicator/NY.GDP.MKTP.KN?format=json&date=2020:2025,2026-12-03
+PA.NUS.FCRF,"Official exchange rate (LCU per US$, period average)",https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?format=json&date=2020:2025,2026-12-03
+TM.QTY.MRCH.XD.WD,Import volume index (2015 = 100),https://api.worldbank.org/v2/country/IDN/indicator/TM.QTY.MRCH.XD.WD?format=json&date=2020:2025,2026-12-03
+TM.UVI.MRCH.XD.WD,Import unit value index (2015 = 100),https://api.worldbank.org/v2/country/IDN/indicator/TM.UVI.MRCH.XD.WD?format=json&date=2020:2025,2026-12-03
+TM.VAL.MRCH.CD.WT,Merchandise imports (current US$),https://api.worldbank.org/v2/country/IDN/indicator/TM.VAL.MRCH.CD.WT?format=json&date=2020:2025,2026-12-03
+TX.QTY.MRCH.XD.WD,Export volume index (2015 = 100),https://api.worldbank.org/v2/country/IDN/indicator/TX.QTY.MRCH.XD.WD?format=json&date=2020:2025,2026-12-03
+TX.UVI.MRCH.XD.WD,Export unit value index (2015 = 100),https://api.worldbank.org/v2/country/IDN/indicator/TX.UVI.MRCH.XD.WD?format=json&date=2020:2025,2026-12-03
+TX.VAL.MRCH.CD.WT,Merchandise exports (current US$),https://api.worldbank.org/v2/country/IDN/indicator/TX.VAL.MRCH.CD.WT?format=json&date=2020:2025,2026-12-03

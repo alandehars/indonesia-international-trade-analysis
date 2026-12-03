@@ -1,0 +1,55 @@
+id,period,value,unit,source_id,locator
+gdp_growth_yoy,2026Q3,5.47,percent,GDP_Q3,Table 5
+gdp_growth_ctc,2026Q1-Q3,5.45,percent,GDP_Q3,Table 5
+gdp_current,2026Q3,6741.0,IDR trillion,GDP_Q3,Table 4
+gdp_real,2026Q3,3633.2,IDR trillion at 2010 prices,GDP_Q3,Table 4
+exports_growth_real,2026Q3,4.59,percent y/y,GDP_Q3,Table 5
+imports_growth_real,2026Q3,7.31,percent y/y,GDP_Q3,Table 5
+exports_growth_contribution,2026Q3,1.16,percentage points y/y,GDP_Q3,Table 5
+imports_growth_contribution_before_subtraction,2026Q3,1.44,percentage points y/y,GDP_Q3,Table 5
+household_growth_contribution,2026Q3,2.62,percentage points y/y,GDP_Q3,Table 5
+fixed_investment_growth_contribution,2026Q3,1.91,percentage points y/y,GDP_Q3,Table 5
+household_growth_contribution,2025,2.62,percentage points,GDP_BRS,Table 5
+fixed_investment_growth_contribution,2025,1.58,percentage points,GDP_BRS,Table 5
+exports_growth_contribution,2025,1.69,percentage points,GDP_BRS,Table 5
+imports_growth_contribution_before_subtraction,2025,0.95,percentage points,GDP_BRS,Table 5
+manufacturing_share_employment,2026-08,13.75,percent,LABOR,Figure 1 KBLI 2025 section C
+agriculture_share_employment,2026-08,28.20,percent,LABOR,Figure 1 KBLI 2025 section A
+wholesale_retail_share_employment,2026-08,17.86,percent,LABOR,Figure 1 KBLI 2025 section G
+transport_storage_share_employment,2026-08,4.43,percent,LABOR,Figure 1 KBLI 2025 section H
+mining_share_employment,2026-08,1.18,percent,LABOR,Figure 1 KBLI 2025 section B
+employed,2026-08,147.99,million persons,LABOR,Table 1
+formal_employed,2026-08,62.25,million persons,LABOR,Figure 3
+informal_employed,2026-08,85.73,million persons,LABOR,Figure 3
+unemployment,2026-08,4.75,percent of labour force,LABOR,Table 1
+employees_wage_monthly,2026-08,3.42,IDR million per month,LABOR,Wages section
+male_employee_wage_monthly,2026-08,3.67,IDR million per month,LABOR,Wages section
+female_employee_wage_monthly,2026-08,2.97,IDR million per month,LABOR,Wages section
+investment_realization,2025,1931.2,IDR trillion,BKPM,Press release
+downstream_investment_realization,2025,584.1,IDR trillion,BKPM,Press release
+downstream_investment_share,2025,30.2,percent,BKPM,Press release
+downstream_investment_yoy,2025,43.3,percent,BKPM,Press release
+nickel_mine_indonesia,2024,2310000,tonnes nickel content,USGS,World Mine Production
+nickel_mine_indonesia,2025,2600000,tonnes nickel content estimate,USGS,World Mine Production
+nickel_mine_world,2024,3710000,tonnes nickel content rounded,USGS,World Mine Production
+nickel_mine_world,2025,3900000,tonnes nickel content estimate rounded,USGS,World Mine Production
+tiva_foreign_share_indonesia,2022,12,percent of gross exports rounded,TIVA,Figure 4.5 A
+tiva_foreign_share_malaysia,2022,34,percent of gross exports rounded,TIVA,Figure 4.5 A
+tiva_foreign_share_thailand,2022,39,percent of gross exports rounded,TIVA,Figure 4.5 A
+tiva_foreign_share_vietnam,2022,49,percent of gross exports rounded,TIVA,Figure 4.5 A
+tiva_forward_indonesia,2022,26.3,percent of gross exports,TIVA,Figure 4.5 B
+oil_import_weight,2024,53.7460,million metric tonnes net,BPS_M1,Table 1
+oil_import_weight,2025,55.3285,million metric tonnes net,BPS_M1,Table 1
+crude_import_weight,2024,16.8562,million metric tonnes net,BPS_M1,Table 1
+crude_import_weight,2025,17.5833,million metric tonnes net,BPS_M1,Table 1
+crude_import_value,2024,10353.0,USD million CIF,BPS_M1,Table 1
+crude_import_value,2025,9276.0,USD million CIF,BPS_M1,Table 1
+biodiesel_domestic_use_release,2025,14.2,million kL,ESDM,Press release vintage
+west_java_exports,2026-01/10,35125.4,USD million FOB,BPS_OCT,Table 5
+east_java_exports,2026-01/10,21957.2,USD million FOB,BPS_OCT,Table 5
+central_sulawesi_exports,2026-01/10,21910.5,USD million FOB,BPS_OCT,Table 5
+west_java_share,2026-01/10,14.10,percent of national exports,BPS_OCT,Table 5
+east_java_share,2026-01/10,8.82,percent of national exports,BPS_OCT,Table 5
+central_sulawesi_share,2026-01/10,8.80,percent of national exports,BPS_OCT,Table 5
+manufacturing_exports_yoy,2026-01/10,9.55,percent,BPS_OCT,Table 4
+manufacturing_exports,2026-01/10,205737.2,USD million FOB,BPS_OCT,Table 4
