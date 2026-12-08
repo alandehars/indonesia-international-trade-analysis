@@ -48,43 +48,31 @@ def customs(name):
 
 def gdp_series(wdi):
     rows = input_rows("bps_gdp_levels")
+    assert [r["year"] for r in rows] == [str(y) for y in range(2020, 2026)]
     output = []
-    for year in range(2020, 2026):
-        wd = wdi[str(year)]
-        if year == 2020:
-            x, m = float(wd["NE.EXP.GNFS.ZS"]), float(wd["NE.IMP.GNFS.ZS"])
-            gdp_real = float(wd["NY.GDP.MKTP.KN"]) / 1e12
-            x_real = float(wd["NE.EXP.GNFS.KN"]) / 1e12
-            m_real = float(wd["NE.IMP.GNFS.KN"]) / 1e12
-            source = "WDI"
-            status = "published"
-        else:
-            data = rows[year - 2021]
-            assert int(data["year"]) == year
-            gdp = float(data["gdp_current_idr_tn"])
-            x = float(data["exports_current_idr_tn"]) / gdp * 100
-            m = float(data["imports_current_idr_tn"]) / gdp * 100
-            gdp_real, x_real, m_real = (float(data[k]) for k in
-                                       ("gdp_real_idr_tn", "exports_real_idr_tn", "imports_real_idr_tn"))
-            source = data["source_id"]
-            status = data["status"]
-            assert abs(x + m - float(wd["NE.TRD.GNFS.ZS"])) < 0.01
+    for data in rows:
+        year = data["year"]
+        wd = wdi[year]
+        gdp = float(data["gdp_current_idr_tn"])
+        x = float(data["exports_current_idr_tn"]) / gdp * 100
+        m = float(data["imports_current_idr_tn"]) / gdp * 100
+        gdp_real, x_real, m_real = (float(data[k]) for k in
+                                   ("gdp_real_idr_tn", "exports_real_idr_tn", "imports_real_idr_tn"))
+        assert abs(x + m - float(wd["NE.TRD.GNFS.ZS"])) < 0.01
         previous = output[-1] if output else None
+        growth = change(gdp_real, previous["gdp_real_idr_tn"]) if previous else -2.07
+        assert abs(growth - float(wd["NY.GDP.MKTP.KD.ZG"])) < 0.01
         x_pp = ((x_real - previous["exports_real_idr_tn"]) / previous["gdp_real_idr_tn"] * 100
                 if previous else None)
         m_pp = (-(m_real - previous["imports_real_idr_tn"]) / previous["gdp_real_idr_tn"] * 100
                 if previous else None)
-        if year == 2021:
-            # WDI links the 2020 real levels on a slightly different vintage.
-            # A single-vintage BPS comparison begins at the 2022 growth observation.
-            x_pp = m_pp = None
-        output.append({"year": year, "exports_gdp_pct": rounded(x), "imports_gdp_pct": rounded(m),
-                       "openness_pct": rounded(x + m), "gdp_growth_pct": rounded(float(wd["NY.GDP.MKTP.KD.ZG"])),
+        output.append({"year": int(year), "exports_gdp_pct": rounded(x), "imports_gdp_pct": rounded(m),
+                       "openness_pct": rounded(x + m), "gdp_growth_pct": rounded(growth),
                        "gdp_real_idr_tn": gdp_real, "exports_real_idr_tn": x_real,
                        "imports_real_idr_tn": m_real, "export_growth_pp": rounded(x_pp),
                        "import_growth_pp_signed": rounded(m_pp),
                        "net_export_growth_pp": rounded(x_pp + m_pp if x_pp is not None else None),
-                       "source_id": source, "status": status})
+                       "source_id": data["source_id"], "status": data["status"]})
     return output
 
 
@@ -131,6 +119,43 @@ def rank_comparison(rows):
     return output
 
 
+def comtrade_crosscheck(annual, rankings):
+    bps = {(r["scope"], r["flow"], r["code"]): r for r in rankings if r["year"] == "2025"}
+    annual_values = {"X": annual["exports"], "M": annual["imports"]}
+    output = []
+    for row in input_rows("comtrade_2025"):
+        scope, flow, key = row["scope"], row["flow"], row["bps_code"]
+        value = float(row["comtrade_value_usd"])
+        bps_rank = None
+        if scope == "world":
+            bps_value = round(annual_values[flow] * 1e6)
+        elif scope == "hs4":
+            bps_value = sum(bps["hs6", flow, code]["value_usd"] for code in ("151110", "151190"))
+        else:
+            record = bps[scope, flow, key]
+            bps_value = record["value_usd"]
+            bps_rank = record["rank"]
+        ct_rank = int(row["comtrade_rank"]) if row["comtrade_rank"] else None
+        output.append({**row, "bps_value_usd": bps_value, "bps_rank": bps_rank,
+                       "rank_agrees": ct_rank == bps_rank if ct_rank is not None else None,
+                       "comtrade_minus_bps_usd": rounded(value - bps_value, 3),
+                       "difference_pct_of_bps": rounded((value / bps_value - 1) * 100)})
+    return output
+
+
+def national_accounts_contributions(observations, gdp):
+    values = {(r["id"], r["period"]): r["value"] for r in observations}
+    output = []
+    for period in ("2025", "2025Q3", "2026Q3"):
+        export = values["exports_growth_contribution", period]
+        imports = -values["imports_growth_contribution_before_subtraction", period]
+        output.append({"period": period, "exports_pp": export, "imports_pp_signed": imports,
+                       "net_exports_pp": rounded(export + imports, 2)})
+    assert round(gdp[-1]["export_growth_pp"], 2) == output[0]["exports_pp"]
+    assert round(gdp[-1]["import_growth_pp_signed"], 2) == output[0]["imports_pp_signed"]
+    return output
+
+
 def main():
     BUILD.mkdir(parents=True, exist_ok=True)
     annual = customs("bps_annual_customs")
@@ -151,6 +176,7 @@ def main():
     gdp = gdp_series(wdi)
     ranks, coverage = rankings(annual_by_year)
     comparisons = rank_comparison(ranks)
+    crosscheck = comtrade_crosscheck(annual_by_year["2025"], ranks)
     use = input_rows("bps_import_use")
     for row in use:
         for k in ("consumption", "intermediate", "capital", "imports"):
@@ -168,17 +194,28 @@ def main():
         bridge = sum(row[k] for k in ("goods_balance_usd_m", "services_balance_usd_m",
                                     "primary_income_usd_m", "secondary_income_usd_m"))
         assert abs(bridge - row["current_account_usd_m"]) <= 2
+        for flow in ("goods", "services"):
+            assert abs(row[f"{flow}_exports_usd_m"] - row[f"{flow}_imports_usd_m"]
+                       - row[f"{flow}_balance_usd_m"]) <= 1, (row["period"], flow)
+    assert [r["period"] for r in external] == [r["period"] for r in services]
+    for row in services:
+        for key in ("travel", "transport", "ict"):
+            assert abs(row[f"{key}_credits_usd_m"] - row[f"{key}_debits_usd_m"]
+                       - row[f"{key}_balance_usd_m"]) <= 1, (row["period"], key)
     observations = input_rows("selected_observations")
     for record in observations:
         record["value"] = float(record["value"])
+    contributions = national_accounts_contributions(observations, gdp)
     facts = {"annual": annual, "monthly": months, "ytd": ytd, "gdp": gdp, "ranks": ranks,
              "comparisons": comparisons, "rank_coverage": coverage, "import_use": use, "bop": external,
-             "services": services, "observations": observations, "wdi": wdi}
+             "services": services, "observations": observations, "wdi": wdi,
+             "crosscheck": crosscheck, "official_contributions": contributions}
     for filename, rows in [
         ("annual_customs.csv", annual), ("monthly_customs.csv", months), ("ytd_customs.csv", ytd),
         ("gdp_summary.csv", gdp), ("rankings.csv", ranks), ("rank_comparison.csv", comparisons),
         ("rank_coverage.csv", coverage), ("import_use.csv", use),
         ("external_accounts.csv", external), ("services_breakdown.csv", services),
+        ("comtrade_crosscheck.csv", crosscheck), ("official_contributions.csv", contributions),
     ]:
         write_csv(DATA / filename, rows)
     (BUILD / "facts.json").write_text(json.dumps(facts, ensure_ascii=False), encoding="utf-8")

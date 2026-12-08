@@ -1,4 +1,7 @@
 period,status,goods_exports_usd_m,goods_imports_usd_m,goods_balance_usd_m,services_exports_usd_m,services_imports_usd_m,services_balance_usd_m,primary_income_usd_m,secondary_income_usd_m,current_account_usd_m,current_account_gdp_pct,reserves_end_usd_m,source_id
+2020,published,163402,135101,28301,15016,24771,-9755,-28911,5932,-4433,-0.4,135897,BI_SEKI_BOP
+2021,published,232835,189029,43806,13951,28550,-14599,-31961,6264,3511,0.3,144905,BI_SEKI_BOP
+2022,published,292538,229866,62672,23208,43165,-19957,-35303,5803,13215,1.0,137233,BI_SEKI_BOP
 2023,published,257681,211411,46269,33607,51283,-17676,-36015,5380,-2042,-0.1,146384,BI_BOP
 2024,published,263091,223252,39839,39090,57575,-18485,-35815,5878,-8583,-0.6,155719,BI_BOP
 2025,provisional,280435,230582,49853,42581,62784,-20204,-37621,6719,-1252,-0.1,156471,BI_BOP

@@ -13,6 +13,11 @@ household_growth_contribution,2025,2.62,percentage points,GDP_BRS,Table 5
 fixed_investment_growth_contribution,2025,1.58,percentage points,GDP_BRS,Table 5
 exports_growth_contribution,2025,1.69,percentage points,GDP_BRS,Table 5
 imports_growth_contribution_before_subtraction,2025,0.95,percentage points,GDP_BRS,Table 5
+gdp_growth_yoy,2025Q3,5.04,percent,GDP_Q3_2025,Table 5
+exports_growth_real,2025Q3,9.91,percent y/y,GDP_Q3_2025,Table 5
+imports_growth_real,2025Q3,1.18,percent y/y,GDP_Q3_2025,Table 5
+exports_growth_contribution,2025Q3,2.39,percentage points y/y,GDP_Q3_2025,Table 5
+imports_growth_contribution_before_subtraction,2025Q3,0.24,percentage points y/y,GDP_Q3_2025,Table 5
 manufacturing_share_employment,2026-08,13.75,percent,LABOR,Figure 1 KBLI 2025 section C
 agriculture_share_employment,2026-08,28.20,percent,LABOR,Figure 1 KBLI 2025 section A
 wholesale_retail_share_employment,2026-08,17.86,percent,LABOR,Figure 1 KBLI 2025 section G
@@ -45,6 +50,19 @@ crude_import_weight,2025,17.5833,million metric tonnes net,BPS_M1,Table 1
 crude_import_value,2024,10353.0,USD million CIF,BPS_M1,Table 1
 crude_import_value,2025,9276.0,USD million CIF,BPS_M1,Table 1
 biodiesel_domestic_use_release,2025,14.2,million kL,ESDM,Press release vintage
+biodiesel_domestic_use_report,2025,14.94,million kL unaudited,ESDM_REPORT,Table 3.16
+palm_estate_area,2025,16.16,million hectares,BPS_ESTATE,Overview p. 3
+palm_smallholder_area_share,2025,43.86,percent of planted area,BPS_ESTATE,Overview p. 3
+palm_oil_production,2025,47.24,million tonnes palm oil,BPS_ESTATE,Overview p. 3
+palm_smallholder_oil_share,2025,37.57,percent of palm oil production,BPS_ESTATE,Overview p. 3
+leather_footwear_establishments_medium_large,2024,1052,establishments in KBLI 15,BPS_MANUF,Table 4.1.1 p. 37
+leather_footwear_workers_medium_large,2024,830179,workers in KBLI 15,BPS_MANUF,Table 4.1.1 p. 37
+merchandise_export_price_index,2026Q3,142.42,index 2023=100,BPS_PRICES,Table 1
+merchandise_import_price_index,2026Q3,144.12,index 2023=100,BPS_PRICES,Table 2
+merchandise_export_price_qoq,2026Q3,5.37,percent q/q,BPS_PRICES,Table 1
+merchandise_import_price_qoq,2026Q3,3.10,percent q/q,BPS_PRICES,Table 2
+merchandise_export_price_yoy,2026Q3,32.53,percent y/y,BPS_PRICES,Table 1
+merchandise_import_price_yoy,2026Q3,28.13,percent y/y,BPS_PRICES,Table 2
 west_java_exports,2026-01/10,35125.4,USD million FOB,BPS_OCT,Table 5
 east_java_exports,2026-01/10,21957.2,USD million FOB,BPS_OCT,Table 5
 central_sulawesi_exports,2026-01/10,21910.5,USD million FOB,BPS_OCT,Table 5

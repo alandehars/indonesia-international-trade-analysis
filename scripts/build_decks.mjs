@@ -1,11 +1,12 @@
 import fs from "node:fs/promises";
 import path from "node:path";
+import { spawnSync } from "node:child_process";
 import { randomUUID } from "node:crypto";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { deckContent } from "./content/deck_content.mjs";
 
 const project = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
-const outputDir = path.join(project, "deliverables");
+const outputDir = process.env.TRADE_OUTPUT_DIR ?? path.join(project, "deliverables");
 const staging = path.join(project, ".research", "build");
 const modules = process.env.RUNTIME_NODE_MODULES;
 const skillDir = process.env.PRESENTATION_SKILL_DIR;
@@ -70,7 +71,7 @@ function renderCover(slide, spec, photo, lang) {
     { fontSize: "49pt", color: colors.white, bold: true });
   text(slide, "Subtitle", spec.s, bounds(67, 438, 485, 84),
     { fontSize: "20pt", color: colors.mint });
-  text(slide, "Data cutoff", lang === "id" ? "Batas data 3 Desember 2026" : "Data cutoff 3 December 2026",
+  text(slide, "Data cutoff", lang === "id" ? "Batas data 8 Desember 2026" : "Data cutoff 8 December 2026",
     bounds(67, 611, 464, 32), { fontSize: "13pt", color: colors.mint, italic: true });
 }
 
@@ -132,7 +133,7 @@ function makeChart(slide, spec) {
     xAxis: { textStyle: style, tickLabelPosition: "low",
       line: { style: "solid", fill: colors.line, width: 1 } },
     yAxis: { min: spec.min ?? 0, max: spec.max, majorUnit: spec.major, textStyle: style,
-      numberFormatCode: pct ? '0"%"' : spec.unit === "pp" || spec.unit === "poin" ? "0.0" : "0",
+      numberFormatCode: pct ? '0"%"' : "0",
       majorGridlines: { style: "solid", fill: colors.line, width: 1 } },
   });
   applyPresentationChartFont(chart, { fontFamily: font });
@@ -168,7 +169,7 @@ async function saveDeck(lang, facts, sources, photo) {
   const specs = deckContent(lang, facts);
   const tables = [];
   const charts = [];
-  const chartSources = {};
+  const workbookSources = {};
   for (const [idx, spec] of specs.entries()) {
     const slide = p.slides.add({ layoutId: (idx === 0 ? layouts.cover : layouts.body).id });
     if (idx === 0) {
@@ -188,7 +189,9 @@ async function saveDeck(lang, facts, sources, photo) {
           tables.push(idx + 1);
         } else {
           charts.push(idx + 1);
-          chartSources["ppt/slides/charts/chart" + charts.length + ".xml"] = spec.footer;
+          const source = lang === "id" ? "Sumber" : "Source";
+          const unit = lang === "id" ? "Satuan" : "Unit";
+          workbookSources[idx + 1] = `${source} – ${spec.footer}. ${unit} – ${spec.unit}.`;
         }
         if (spec.items?.length) {
           const x = L + width + 42;
@@ -201,9 +204,17 @@ async function saveDeck(lang, facts, sources, photo) {
       sources: sourcesText(spec.src, sources),
     });
   }
+  const exported = path.join(staging, lang + "-exported.pptx");
   const draft = path.join(staging, lang + "-candidate.pptx");
   const finalPath = path.join(outputDir, filename);
-  await (await PresentationFile.exportPptx(p)).save(draft);
+  await (await PresentationFile.exportPptx(p)).save(exported);
+  const workbookFormat = spawnSync(python,
+    [path.join(project, "scripts", "format_chart_workbooks.py"), exported, draft, font,
+      lang === "id" ? "Kategori" : "Category"],
+    { input: Buffer.from(JSON.stringify(workbookSources), "utf8"), encoding: "utf8",
+      env: { ...process.env, PYTHONIOENCODING: "utf-8" } });
+  if (workbookFormat.error) throw workbookFormat.error;
+  if (workbookFormat.status !== 0) throw new Error(workbookFormat.stderr || "Chart workbook formatting failed.");
   console.log(lang, "exported", specs.length, "slides with", tables.length, "tables and", charts.length, "charts");
   const result = await finalizePresentation({
     workspaceDir: project, candidatePath: draft, finalPath, pythonExecutable: python,
@@ -213,8 +224,8 @@ async function saveDeck(lang, facts, sources, photo) {
       ...tables.flatMap(slide => ["--require-native-table-slide", String(slide)])],
     requestedContentSlideCount: 23, maxTotalSlideCount: 24,
     requiredNativeTableOwnerSlides: tables, requiredNativeChartOwnerSlides: charts,
-    fontPolicy: { basis: "design", families: [font] }, chartSources,
-    materializeLiteralChartWorkbooks: true, verifyArtifactToolImport: true,
+    fontPolicy: { basis: "design", families: [font] },
+    verifyArtifactToolImport: true,
     receiptPath: path.join(staging, lang + "-presentation-validation-" + randomUUID() + ".json"),
   });
   console.log(lang, result.finalPath ?? finalPath);
