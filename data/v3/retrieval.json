@@ -1,0 +1,215 @@
+{
+  "access_date": "2026-12-10",
+  "requests": {
+    "market_2025_1": {
+      "file": "market_2025_1.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=36%2C124%2C276%2C392%2C826&cmdCode=090111%2C090121%2C180400%2C180500%2C151190%2C030617%2C160414%2C400122%2C640411%2C940360%2C850440%2C720260%2C721933&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true&partnerCode=0%2C360",
+      "sha256": "4cdf78f99d927f5ad4109f615901d8dcb9e17746e82c54f262ed415b66280d9c",
+      "count": 127
+    },
+    "market_2025_2": {
+      "file": "market_2025_2.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=842%2C156%2C699%2C528%2C784&cmdCode=090111%2C090121%2C180400%2C180500%2C151190%2C030617%2C160414%2C400122%2C640411%2C940360%2C850440%2C720260%2C721933&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true&partnerCode=0%2C360",
+      "sha256": "4a9a4c424b7492d5017870d2696d92e2108a5511545faf0b89d90576773d7cbe",
+      "count": 99
+    },
+    "market_2025_3": {
+      "file": "market_2025_3.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=710%2C704%2C458%2C410%2C682&cmdCode=090111%2C090121%2C180400%2C180500%2C151190%2C030617%2C160414%2C400122%2C640411%2C940360%2C850440%2C720260%2C721933&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true&partnerCode=0%2C360",
+      "sha256": "d01319ca526e97f495ced705c482c7a6f10ac9be77003ea08916f636dd6977fd",
+      "count": 99
+    },
+    "world_id_2025": {
+      "file": "world_id_2025.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=360&cmdCode=090111%2C090121%2C180400%2C180500%2C151190%2C030617%2C160414%2C400122%2C640411%2C940360%2C850440%2C720260%2C721933&flowCode=X&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true&partnerCode=0",
+      "sha256": "3545a21fd53d9c36288ce32721988c2219e4f2135685dedb77504b57b2bfdbc0",
+      "count": 13
+    },
+    "market_2022_1": {
+      "file": "market_2022_1.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&reporterCode=36%2C124%2C276%2C392%2C826&cmdCode=090111%2C090121%2C180400%2C180500%2C151190%2C030617%2C160414%2C400122%2C640411%2C940360%2C850440%2C720260%2C721933&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true&partnerCode=0%2C360",
+      "sha256": "e14fd5b0481a0d340fde2b7d3652d5a72c784b0fe006a85ada06473bfb00f30d",
+      "count": 123
+    },
+    "market_2022_2": {
+      "file": "market_2022_2.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&reporterCode=842%2C156%2C699%2C528%2C784&cmdCode=090111%2C090121%2C180400%2C180500%2C151190%2C030617%2C160414%2C400122%2C640411%2C940360%2C850440%2C720260%2C721933&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true&partnerCode=0%2C360",
+      "sha256": "783a75ebb16b51771abb9f1bab39417fdf387d76e6131083b585ce70f12ffa32",
+      "count": 121
+    },
+    "market_2022_3": {
+      "file": "market_2022_3.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&reporterCode=710%2C704%2C458%2C410%2C682&cmdCode=090111%2C090121%2C180400%2C180500%2C151190%2C030617%2C160414%2C400122%2C640411%2C940360%2C850440%2C720260%2C721933&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true&partnerCode=0%2C360",
+      "sha256": "ee302e70d15b35e5961144a00de374a527b64e5f34cda0c596303dc765c3afcf",
+      "count": 118
+    },
+    "world_id_2022": {
+      "file": "world_id_2022.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&reporterCode=360&cmdCode=090111%2C090121%2C180400%2C180500%2C151190%2C030617%2C160414%2C400122%2C640411%2C940360%2C850440%2C720260%2C721933&flowCode=X&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true&partnerCode=0",
+      "sha256": "f465b6559677b7ca03eee3a603302d8ad7ce34734d8d7caa18cebc78f2fecbb1",
+      "count": 13
+    },
+    "mirror_2025_1": {
+      "file": "mirror_2025_1.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=360&cmdCode=090111%2C090121%2C180400%2C180500%2C151190%2C030617%2C160414%2C400122%2C640411%2C940360%2C850440%2C720260%2C721933&flowCode=X&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true&partnerCode=36%2C124%2C276%2C392%2C826",
+      "sha256": "aaf8d4d5bc8d73e8ee9f04105eca3e7818bddbb126266b6ca448837b6b8f44af",
+      "count": 57
+    },
+    "mirror_2025_2": {
+      "file": "mirror_2025_2.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=360&cmdCode=090111%2C090121%2C180400%2C180500%2C151190%2C030617%2C160414%2C400122%2C640411%2C940360%2C850440%2C720260%2C721933&flowCode=X&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true&partnerCode=842%2C156%2C699%2C528%2C784",
+      "sha256": "7d2515f721bb79131e49670d706a2b71bf096719797612e6b373bb69d9476856",
+      "count": 60
+    },
+    "mirror_2025_3": {
+      "file": "mirror_2025_3.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=360&cmdCode=090111%2C090121%2C180400%2C180500%2C151190%2C030617%2C160414%2C400122%2C640411%2C940360%2C850440%2C720260%2C721933&flowCode=X&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true&partnerCode=710%2C704%2C458%2C410%2C682",
+      "sha256": "53678d98c7fcf41b536386480e9da458b6f2a6eee69603a4eaced88874052548",
+      "count": 56
+    },
+    "inputs_2025_270900": {
+      "file": "inputs_2025_270900.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=360&cmdCode=270900&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "93c38f81381799e05ed23581790bb03095ccf450b4012a156fb422a8b0cc8bac",
+      "count": 19
+    },
+    "inputs_2025_271019": {
+      "file": "inputs_2025_271019.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=360&cmdCode=271019&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "5039d05e19901d41325fa1a975667fb2ba0aa758f2060118da5706ec678ebdca",
+      "count": 52
+    },
+    "inputs_2025_854231": {
+      "file": "inputs_2025_854231.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=360&cmdCode=854231&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "bcaf06b73f10c4cd5ad90454da6b4b85e6156fdb479d4a752e946ee7a281979c",
+      "count": 59
+    },
+    "inputs_2025_847150": {
+      "file": "inputs_2025_847150.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=360&cmdCode=847150&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "8265c78512ecfbbd7d218fbe8fe656cc4d3690b63e9d88fb098ff8d294fc5466",
+      "count": 45
+    },
+    "inputs_2025_100199": {
+      "file": "inputs_2025_100199.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=360&cmdCode=100199&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "57f2586deb8b6d8f43830def2aedd7e02c73fd7ea83001e775c139eb83606c77",
+      "count": 24
+    },
+    "suppliers_124_180500": {
+      "file": "suppliers_124_180500.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=124&cmdCode=180500&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "9cdd459d218ed3d162a572fb93e2f744468046e03a988dc14b084a31b7b1079d",
+      "count": 67
+    },
+    "suppliers_124_640411": {
+      "file": "suppliers_124_640411.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=124&cmdCode=640411&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "48041395420cd3aa914a2610367d176f38ee0273922c4b9112ceb32e745d7a8c",
+      "count": 99
+    },
+    "suppliers_156_720260": {
+      "file": "suppliers_156_720260.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=156&cmdCode=720260&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "b276b186cf408d9a9c7db0cc0c4421af7de94faad392298220f319fe7c19cd72",
+      "count": 20
+    },
+    "suppliers_276_180400": {
+      "file": "suppliers_276_180400.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=276&cmdCode=180400&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "fc2f9936c74b632310bbf0302a5f78e1158431b1fd20ee926a9a122673b67af4",
+      "count": 46
+    },
+    "suppliers_276_721933": {
+      "file": "suppliers_276_721933.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=276&cmdCode=721933&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "7543a36d1204ffedead1ab4d2abe6ad5b847f201c14be15f3621c3d009a0d2de",
+      "count": 38
+    },
+    "suppliers_36_090111": {
+      "file": "suppliers_36_090111.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=36&cmdCode=090111&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "5511991fafec7bd68ff2513b392380c07d8093472a6d3cf51491a4717858ef3f",
+      "count": 50
+    },
+    "suppliers_36_180400": {
+      "file": "suppliers_36_180400.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=36&cmdCode=180400&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "713370ebe7cfbf41306fb1d2b8b4f226f1c1af607a2462212f1f50eb3f54abbe",
+      "count": 24
+    },
+    "suppliers_36_850440": {
+      "file": "suppliers_36_850440.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=36&cmdCode=850440&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "4641c85cd90cb990db68b01ccb89cf5e2dc71b6917c2d6ac2566b51ec3c466f9",
+      "count": 93
+    },
+    "suppliers_392_030617": {
+      "file": "suppliers_392_030617.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=392&cmdCode=030617&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "e5bf0426fb8cb3c6a2a2237e56f99f70bf1ac48b30ec5f3f1025d72c949186ba",
+      "count": 32
+    },
+    "suppliers_392_400122": {
+      "file": "suppliers_392_400122.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=392&cmdCode=400122&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "43c0e44fb075012cb376372b59e446e1f91539b73fa4a78dbea3ef350490e4c3",
+      "count": 8
+    },
+    "suppliers_458_940360": {
+      "file": "suppliers_458_940360.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=458&cmdCode=940360&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "75fc3d7aabdb9f750143c4601af0ee48e0ff6072e3f2823704211e1494bff295",
+      "count": 59
+    },
+    "suppliers_528_180400": {
+      "file": "suppliers_528_180400.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=528&cmdCode=180400&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "0cebc586e162af0c04f7197615c33107dfd85d798fc422d8ad02ff84f0422848",
+      "count": 66
+    },
+    "suppliers_682_090111": {
+      "file": "suppliers_682_090111.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=682&cmdCode=090111&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "510bad3db0b96fed3909796633ced30d3f8ac331b2f62e8693177369057ba682",
+      "count": 62
+    },
+    "suppliers_699_151190": {
+      "file": "suppliers_699_151190.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=699&cmdCode=151190&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "c6e85fcaf7978afc535481f4f85c29044c8728f7c06ff9763c287c0e11ab04d3",
+      "count": 14
+    },
+    "suppliers_710_090111": {
+      "file": "suppliers_710_090111.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=710&cmdCode=090111&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "bc0349bac97cc08833163d2e576efeba7221cd4ab1dee18cf39c88a34495a4e5",
+      "count": 65
+    },
+    "suppliers_826_640411": {
+      "file": "suppliers_826_640411.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=826&cmdCode=640411&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "f624ba8645d3ec39134744906128496e591f6dc04248fc3cfa0827b17af56b5d",
+      "count": 57
+    },
+    "suppliers_842_030617": {
+      "file": "suppliers_842_030617.json",
+      "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=842&cmdCode=030617&flowCode=M&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500&includeDesc=true",
+      "sha256": "3208916c228305f291f2c81456912f62863c3f40f6ad06bf063974cf82d7af84",
+      "count": 39
+    },
+    "tiva26": {
+      "file": "tiva26.csv",
+      "url": "https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.2/.IDN..W..A?startPeriod=2020&endPeriod=2024&format=csvfilewithlabels",
+      "sha256": "2b4226964f6cd91b481ab28fd99dd91fbe868e6409b6909633ac614929173e1f",
+      "count": 8320
+    },
+    "tiva25": {
+      "file": "tiva25.csv",
+      "url": "https://sdmx.oecd.org/sti-public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.1/.IDN..W..A?startPeriod=2022&endPeriod=2022&format=csvfilewithlabels",
+      "sha256": "8c29b1eedb9f32fc7b483e44fdbca54441d012a7cc8cd33fa614a0f325fa304a",
+      "count": 1664
+    }
+  }
+}

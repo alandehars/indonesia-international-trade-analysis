@@ -1,6 +1,45 @@
 # Perdagangan internasional Indonesia / Indonesia’s international trade
 
-## Bahasa Indonesia
+## V3 · Dampak ekonomi dan strategi ekspor / Economic impact and export strategy
+
+Batas data V3 adalah **10 Desember 2026 WIB**. Peringkat dan data mitra memakai tahun penuh 2025. Barang 2026 mencakup Januari–Oktober, PDB dan neraca pembayaran mencapai Q3, dan TiVA edisi 2026 mencapai tahun referensi 2024. The V3 cutoff is **10 December 2026 WIB**. Rankings use full-year 2025. Matched 2026 merchandise data run through October and GDP and BI through Q3. TiVA has observations through 2024.
+
+| Bahasa / Language | Artikel / Article | Presentasi / Presentation |
+| --- | --- | --- |
+| Indonesia | [Artikel V3](deliverables/Perdagangan_Internasional_Indonesia_ID_V3.docx) | [PowerPoint V3](deliverables/Perdagangan_Internasional_Indonesia_ID_V3.pptx) |
+| English | [V3 article](deliverables/Indonesia_International_Trade_EN_V3.docx) | [V3 PowerPoint](deliverables/Indonesia_International_Trade_EN_V3.pptx) |
+
+V3 menyaring 13 produk di 15 pasar (195 pasangan), mengulas akses untuk 17 pasangan dan menguji konsentrasi lima kelompok input impor. Peringkat dalam kelompok keputusan memakai tiga set bobot. V3 screens 13 products across 15 markets (195 combinations), reviews access in 17 cases and measures concentration for five strategic imports. Rankings within each decision are tested under three sets of weights. [Matriks keputusan / Decision matrix](data/v3/market_decisions.csv).
+
+### Perubahan V2 ke V3 / V2 to V3 changes
+
+Pembanding / Baseline [V2 `41d0064`](https://github.com/alandehars/indonesia-international-trade-analysis/commit/41d00643aa6ef758546e32c32afe0b5464275804). Empat file V2 dipertahankan. The four V2 files are retained.
+
+| Cakupan / Topic | Bukti V2 / V2 evidence | Temuan V3 dan implikasi / V3 result and implication |
+| --- | --- | --- |
+| Barang dan PDB / Goods and GDP | Surplus BPS US$41,14 miliar pada 2025 dan US$12,26 miliar Januari–Oktober 2026. Ekspor neto triwulan III 2025 +2,15 pp dan 2026 −0,28 pp. / BPS surplus US$41.14bn in 2025 and US$12.26bn January–October 2026. Q3 net exports +2.15 pp in 2025 and −0.28 pp in 2026. | Audit mengonfirmasi angka dasar. Surplus padanan turun US$23,66 miliar. Konsumsi dan investasi tetap menjelaskan bagian penting dari pertumbuhan Q3 2026 ketika ekspor neto mengurangi pertumbuhan. / The baseline reconciles. The matched surplus narrowed US$23.66bn. Consumption and fixed investment supported Q3 2026 growth as net exports subtracted. [Audit CSV](data/v3/audit_v2.csv). |
+| Akun eksternal / External accounts | Jasa dan transaksi berjalan BI sampai triwulan III 2026. / BI services and current account through Q3 2026. | Konteks dampak diperluas melalui perdagangan jasa, pendapatan, harga, dan penggunaan impor. Defisit jasa 2025 US$20,20 miliar dan defisit transaksi berjalan Q3 2026 US$2,02 miliar. / The extended analysis connects services, income, prices and imported inputs. The 2025 services deficit was US$20.20bn and the Q3 2026 current-account deficit US$2.02bn. [BI NPI, Tabel 1–4](https://www.bi.go.id/id/publikasi/laporan/Documents/NPI_Tw-III_2026.pdf#page=33). |
+| Nilai tambah / Value added | TiVA edisi 2025 untuk 2022, kandungan asing sekitar 12%. / 2025 TiVA edition, 2022 foreign content about 12%. | Untuk 2022, nilai berubah dari 12,26% menjadi 11,30% antar-edisi. Edisi baru mencatat 10,62% pada 2024 dan 20,19% nilai tambah domestik terkait permintaan akhir luar negeri. / The same 2022 year was revised from 12.26% to 11.30%. The 2026 edition gives 10.62% in 2024 and 20.19% of all domestic value added tied to foreign final demand. [OECD country note](https://www.oecd.org/en/publications/trade-in-value-added-country-notes_f5cbfae2-en/indonesia_68f2d487-en.html) · [TiVA CSV](data/v3/tiva.csv). |
+| Pekerjaan dan investasi / Labour and investment | Sakernas, skala alas kaki, studi historis, dan realisasi investasi hilir 2025. / Labour force survey, footwear capacity, historical studies and 2025 downstream investment. | Tambahan bukti produksi kopi, kakao dan udang serta realisasi hilirisasi Jan–Sep 2026 Rp480,0 triliun. PDB, upah, investasi dan kapasitas memakai satuan serta konsep yang berbeda. / Coffee, cocoa and shrimp capacity and Rp480.0tn of Jan–Sep 2026 downstream investment add context for GDP, wages and exposure. [BKPM](https://www.bkpm.go.id/id/info/siaran-pers/dua-tahun-pemerintahan-presiden-prabowo-investasi-tembus-rp3-923-2-triliun-dan-serap-5-49-juta-tenaga-kerja) · [Catatan observasi / Observation records](data/v3/impact_observations.json). |
+| Strategi pasar / Market strategy | Peringkat barang, mitra, dan konteks perjanjian. / Product and partner rankings and agreement context. | Matriks per HS6 menambah pertumbuhan impor, pemasok pesaing dan uji cermin FOB. Kanada menerapkan CICEPA mulai 1 Desember 2026 dan Britania Raya menangguhkan preferensi alas kaki Indonesia sejak 1 Januari 2026. / The HS6 matrix adds import growth, competing origins and mirror checks. CICEPA took effect on 1 December 2026 and the UK’s footwear preference suspension on 1 January 2026. [CBSA](https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-31-eng.html) · [UK DCTS](https://www.gov.uk/government/publications/developing-countries-trading-scheme-dcts-goods-graduation-notice/developing-countries-trading-scheme-dcts-goods-graduation-from-1-january-2026-to-31-december-2028). |
+
+### Reproduksi V3 / Rebuild V3
+
+Siapkan Python dengan `requirements.txt`. Jalankan dari akar repositori. Tetapkan `TRADE_OUTPUT_DIR` ke direktori absolut baru untuk pemeriksaan hasil. Prepare Python with `requirements.txt`. Run from the repository root and set `TRADE_OUTPUT_DIR` to a fresh absolute directory for review.
+
+```sh
+python scripts/prepare_data.py
+python scripts/v3/analyze.py
+python scripts/v3/build_articles.py
+```
+
+Untuk PowerPoint, siapkan tiga variabel runtime pada petunjuk V2 di bawah. Tetapkan `TRADE_EDITION=v3` dan jalankan `node scripts/build_decks.mjs`. Tujuh grafik di setiap PowerPoint menggunakan lembar data tertanam. For PowerPoint, configure the three runtime variables in the V2 instructions below, set `TRADE_EDITION=v3` and run `node scripts/build_decks.mjs`. Each deck contains seven editable charts with embedded data.
+
+- [Data dan metode V3 / V3 data and methods](data/v3/README.md)
+- [Daftar sumber tambahan / Additional source register](data/v3/sources.json)
+- [Parameter dan hash tangkapan sumber / Source query parameters and response hashes](data/v3/retrieval.json)
+
+## Bahasa Indonesia · V2
 
 Riset ini menelaah komposisi perdagangan Indonesia dan hubungannya dengan PDB, investasi, pekerjaan, harga, dan neraca pembayaran selama **2020–2026**. Edisi revisi memakai batas data **8 Desember 2026**. Data barang tahun penuh tersedia sampai 2025. Data 2026 mencakup perdagangan barang hingga Oktober, PDB, neraca pembayaran, dan indeks harga perdagangan hingga triwulan III, serta Sakernas Agustus.
 
@@ -28,7 +67,7 @@ python scripts/build_articles.py
 
 `prepare_data.py` menghitung pangsa, peringkat, perubahan tahunan, dan kontribusi ekspor neto. Skrip juga memeriksa rekonsiliasi saldo serta menghasilkan tabel uji silang. Grafik artikel tersimpan di `.research/build/charts/`. Untuk PowerPoint, gunakan Node.js dengan Artifact Tool dan helper presentasi di lingkungan Codex. Isi `RUNTIME_NODE_MODULES`, `PRESENTATION_SKILL_DIR`, dan `RUNTIME_PYTHON` dengan lokasi runtime yang aktif, lalu jalankan `node scripts/build_decks.mjs`. Tetapkan `TRADE_OUTPUT_DIR` ke direktori keluaran absolut yang masih kosong untuk membangun versi baru tanpa menimpa file yang telah diverifikasi.
 
-## English
+## English · V2
 
 This study examines Indonesia’s trade composition and its links to GDP, investment, employment, prices, and the balance of payments over **2020–2026**. The revised edition uses a data cutoff of **8 December 2026**. Full-year merchandise data run through 2025. The 2026 coverage reaches October for goods, the third quarter for GDP, the balance of payments and trade price indices, and August for the labour force survey.
 

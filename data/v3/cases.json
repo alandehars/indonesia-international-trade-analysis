@@ -1,0 +1,317 @@
+[
+  {
+    "market": "36",
+    "hs6": "850440",
+    "base_duty_pct": 0,
+    "gate": false,
+    "risk_flags": ["safety-certification", "aftersales", "imported-components"],
+    "sources": ["AU85", "IA_CEPA", "AU_RCM", "TIVA26"],
+    "access_id": "8504.40.30 dan .90 bebas bea umum saat ini. Untuk peralatan dalam cakupan EESS, importir yang bertanggung jawab memeriksa bukti, registrasi dan tanda RCM. Gunakan bukti asal jika mengklaim IA-CEPA.",
+    "access_en": "Tariff lines 8504.40.30 and .90 are currently duty-free at the general rate. For in-scope equipment, the EESS Responsible Supplier checks evidence, registration and RCM labelling. Prove origin if claiming IA-CEPA.",
+    "action_id": "Uji satu tipe dengan sertifikasi dan kontrak purnajual. Ukur kegagalan, biaya garansi, komponen impor dan kontribusi desain atau perakitan lokal sebelum menambah volume.",
+    "action_en": "Pilot one certified model with an after-sales agreement. Track failures, warranty cost, imported components and the contribution from local design or assembly before scaling."
+  },
+  {
+    "market": "699",
+    "hs6": "151190",
+    "base_duty_pct": 27.5,
+    "gate": false,
+    "risk_flags": ["policy-volatility", "margin", "traceability"],
+    "sources": ["IN_DUTY", "IN_AITIGA", "IN_FOOD", "BPS_ESTATE", "BPS_X36"],
+    "access_id": "Acuan BCD 27,5% setelah penurunan September pada sawit selain mentah. Periksa subpos, pajak dan pungutan serta aturan asal AITIGA sebelum mengandalkan preferensi. Pangan melalui FSSAI.",
+    "access_en": "Use the 27.5% BCD benchmark following September’s cut on palm oil other than crude. Check the tariff line, taxes and charges and AITIGA origin before relying on a preference. Food shipments go through FSSAI.",
+    "action_id": "Jaga pembeli dengan marjin yang lolos simulasi pungutan dan ongkos tanker. Tinjau kontrak berulang tiap perubahan bea dan lacak harga tandan petani serta pasokan pangan domestik.",
+    "action_en": "Keep buyers whose margins withstand a duty and tanker-cost stress test. Review recurring contracts as duties change and track farm-gate bunch prices and domestic food supply."
+  },
+  {
+    "market": "36",
+    "hs6": "090111",
+    "base_duty_pct": 0,
+    "gate": false,
+    "risk_flags": [
+      "biosecurity"
+    ],
+    "sources": [
+      "AU09",
+      "IA_CEPA",
+      "AU_BICON",
+      "BPS_ESTATE"
+    ],
+    "access_id": "0901.11.00 bebas bea umum. IA-CEPA tersedia bagi barang asal yang memenuhi syarat. Importir memeriksa jalur BICON dan kemasan.",
+    "access_en": "Tariff line 0901.11.00 is duty-free at the general rate. IA-CEPA is available for qualifying originating goods. The importer checks the BICON pathway and packaging.",
+    "action_id": "Uji kontrak lot terlacak dengan roaster, kontrol kelembapan, asuransi transit dan pembayaran dengan verifikasi pembeli.",
+    "action_en": "Pilot traceable lots with roasters, control moisture, insure transit and verify the buyer before granting credit."
+  },
+  {
+    "market": "36",
+    "hs6": "180400",
+    "base_duty_pct": 0,
+    "gate": false,
+    "risk_flags": [
+      "food-spec"
+    ],
+    "sources": [
+      "AU18",
+      "IA_CEPA"
+    ],
+    "access_id": "1804.00.00 bebas bea umum. Dokumentasikan asal jika mengklaim IA-CEPA. Sepakati spesifikasi pangan dan toleransi suhu.",
+    "access_en": "Tariff line 1804.00.00 is duty-free at the general rate. Document origin if claiming IA-CEPA. Agree food specifications and temperature tolerances.",
+    "action_id": "Perpanjang kontrak dengan pengolah dan ukur marjin per kg setelah biaya gudang serta angkut.",
+    "action_en": "Renew processor contracts and measure margin per kg after warehousing and freight."
+  },
+  {
+    "market": "124",
+    "hs6": "180500",
+    "base_duty_pct": 0,
+    "gate": false,
+    "risk_flags": [
+      "food-spec"
+    ],
+    "sources": [
+      "CA18",
+      "CA_AGR",
+      "CA_FOOD"
+    ],
+    "access_id": "1805.00.00 bebas MFN dan IDT. CICEPA berlaku 1 Desember 2026. Manfaat tarif tambahan nol pada pos ini. Importir memeriksa lisensi dan kontrol pangan.",
+    "access_en": "Tariff line 1805.00.00 is duty-free under MFN and IDT. CICEPA took effect on 1 December 2026. The line offers no incremental tariff saving. Importers check licensing and food controls.",
+    "action_id": "Jual batch percobaan berdasarkan spesifikasi kadar lemak dan kontaminan. Minta penawaran angkut dua rute sebelum kontrak.",
+    "action_en": "Offer trial batches against fat content and contaminant specifications. Obtain freight quotes on two routes before contracting."
+  },
+  {
+    "market": "124",
+    "hs6": "640411",
+    "base_duty_pct": 18,
+    "gate": false,
+    "risk_flags": [
+      "origin",
+      "labour-trace"
+    ],
+    "sources": [
+      "CA64",
+      "CA_AGR",
+      "BPS_MANUF"
+    ],
+    "access_id": "Contoh 6404.11.99 MFN 18% dan IDT 16,5% untuk barang asal. Tarif subpos berbeda. Verifikasi aturan produk dan sertifikasi asal dengan daftar bahan.",
+    "access_en": "Representative line 6404.11.99 carries 18% MFN and 16.5% IDT for originating goods. Rates vary by tariff line. Verify product rules and origin certification against the bill of materials.",
+    "action_id": "Pertahankan kontrak sepatu olahraga, ukur penghematan aktual setelah dokumentasi dan lacak upah serta pemasok lokal.",
+    "action_en": "Keep sports footwear contracts, measure actual savings after documentation costs, and track wages and local suppliers."
+  },
+  {
+    "market": "276",
+    "hs6": "180400",
+    "base_duty_pct": 7.7,
+    "gate": false,
+    "risk_flags": [
+      "traceability",
+      "price-volatility"
+    ],
+    "sources": [
+      "EU18",
+      "EU_CBI",
+      "EUDR",
+      "CEPA",
+      "BPS_ESTATE"
+    ],
+    "access_id": "CN 1804 00 00 MFN 7,7% sebagai acuan konservatif. GSP hanya jika syarat asal dan tanggal terpenuhi. Belum gunakan tarif CEPA. Uji geolokasi dan data pemasok untuk EUDR.",
+    "access_en": "Use the 7.7% conventional duty on CN 1804 00 00 as a conservative benchmark. GSP requires eligible origin and entry date. Exclude CEPA rates from pricing. Validate supplier geolocation and EUDR due-diligence data.",
+    "action_id": "Buka kontrak pilot dengan pengolah yang menyetujui dokumen keterlacakan. Ukur volume berulang, biaya kepatuhan dan marjin.",
+    "action_en": "Pilot with a processor that accepts the traceability file. Track repeat volume, compliance costs and margin."
+  },
+  {
+    "market": "276",
+    "hs6": "721933",
+    "base_duty_pct": null,
+    "gate": true,
+    "risk_flags": [
+      "trade-remedy",
+      "buyer-qualification",
+      "energy"
+    ],
+    "sources": [
+      "EU_STEEL",
+      "EU_REVIEW",
+      "WTO",
+      "PP24"
+    ],
+    "access_id": "Subpos CN 7219 33 10 dan 90 tercakup tindakan antidumping dan antisubsidi. Tarif bergantung produsen. Dapatkan penetapan tarif dasar, tindakan atau kuota yang berlaku saat masuk.",
+    "access_en": "CN lines 7219 33 10 and 90 fall within antidumping and countervailing measures. Rates vary by producer. Obtain the base duty and applicable measures or quotas for entry.",
+    "action_id": "Tunda kapasitas baru yang khusus menyasar pembeli ini. Uji kontrak pabrik domestik. Tinjau ulang dengan penetapan tertulis dan marjin yang lolos uji biaya.",
+    "action_en": "Defer capacity dedicated to this market and test domestic mill contracts. Reopen when written duty treatment and a viable stress-tested margin are available."
+  },
+  {
+    "market": "392",
+    "hs6": "400122",
+    "base_duty_pct": 0,
+    "gate": false,
+    "risk_flags": [
+      "commodity-price"
+    ],
+    "sources": [
+      "JP40",
+      "BPS_ESTATE"
+    ],
+    "access_id": "4001.22-000 bebas bea. Pembeli industri mensyaratkan mutu dan lot konsisten. Dokumentasikan asal serta kadar kotoran sesuai kontrak.",
+    "access_en": "Tariff line 4001.22-000 is duty-free. Industrial buyers require consistent specifications and batches. Document origin and dirt content under the contract.",
+    "action_id": "Jaga pembeli ban, bayar insentif mutu petani, dan tambah pembeli kedua sebelum menambah kapasitas pengolahan.",
+    "action_en": "Retain tyre buyers, reward growers for quality, and qualify a second buyer before adding processing capacity."
+  },
+  {
+    "market": "392",
+    "hs6": "030617",
+    "base_duty_pct": 1,
+    "gate": false,
+    "risk_flags": [
+      "cold-chain",
+      "food-spec"
+    ],
+    "sources": [
+      "JP03",
+      "JP_EPA",
+      "JP_FOOD"
+    ],
+    "access_id": "0306.17-000 WTO 1%, bebas berdasarkan IJEPA jika asal dibuktikan. Importir menyiapkan notifikasi pangan. Uji residu dan rantai dingin.",
+    "access_en": "Tariff line 0306.17-000 is 1% WTO and duty-free under IJEPA with proof of origin. The importer prepares food notification. Verify residues and the cold chain.",
+    "action_id": "Perkuat hubungan dengan pembeli Jepang dan audit suhu per lot. Jalur diversifikasi untuk produsen yang lolos kualifikasi Jepang.",
+    "action_en": "Deepen Japanese buyer relationships and audit temperatures by lot. A diversification route for producers that pass Japanese qualification."
+  },
+  {
+    "market": "156",
+    "hs6": "720260",
+    "base_duty_pct": 2,
+    "gate": false,
+    "risk_flags": [
+      "destination-concentration",
+      "nickel-price",
+      "energy"
+    ],
+    "sources": [
+      "CN_TARIFF",
+      "PP24",
+      "USGS",
+      "BKPM26",
+      "KEE_XIE"
+    ],
+    "access_id": "72026000 MFN 2% dan tarif sementara 2026 sebesar 0%. Periksa perubahan penetapan dan aturan ekspor Indonesia. Gunakan penetapan asal bila memilih tarif preferensi lain.",
+    "access_en": "Tariff line 72026000 has 2% MFN and a 0% provisional rate for 2026. Check amendments and Indonesian export rules. Obtain an origin determination if claiming another preferential rate.",
+    "action_id": "Jaga kontrak menguntungkan, pakai batas risiko pembeli dan harga, tingkatkan pasokan untuk pengguna domestik. Uji kontrak alternatif sebelum investasi.",
+    "action_en": "Retain profitable contracts, set counterparty and price limits, and build linkages with domestic users. Test alternative contracts before investing."
+  },
+  {
+    "market": "710",
+    "hs6": "090111",
+    "base_duty_pct": 0,
+    "gate": false,
+    "risk_flags": [
+      "payment-country-risk",
+      "route"
+    ],
+    "sources": [
+      "ZA09",
+      "OECD_RISK",
+      "BPS_ESTATE"
+    ],
+    "access_id": "0901.11.10/20/90 bebas bea umum. Kategori risiko kredit ekspor OECD 4. Importir memverifikasi syarat fitosanitari dan dokumen lot.",
+    "access_en": "Tariff lines 0901.11.10/20/90 are duty-free at the general rate. OECD export-credit risk category 4. The importer verifies phytosanitary and lot documentation.",
+    "action_id": "Uji lot kopi hijau melalui importir Durban atau Cape Town dengan letter of credit terkonfirmasi jika layak dan penawaran logistik tertulis.",
+    "action_en": "Pilot green coffee with a Durban or Cape Town importer, using a confirmed letter of credit where viable and written logistics quotes."
+  },
+  {
+    "market": "458",
+    "hs6": "940360",
+    "base_duty_pct": 0,
+    "gate": false,
+    "risk_flags": [
+      "wood-trace",
+      "channel"
+    ],
+    "sources": [
+      "MY94",
+      "MY_ATIGA"
+    ],
+    "access_id": "Contoh 9403.60.90 00 tarif dasar 0%. ATIGA tersedia jika syarat asal barang terpenuhi. Konfirmasi subpos, bukti asal dan dokumen legalitas kayu.",
+    "access_en": "Representative line 9403.60.90 00 has a 0% base duty. ATIGA is available for qualifying goods. Confirm the tariff line, origin evidence and timber documentation.",
+    "action_id": "Uji pesanan desain furnitur dengan pembeli regional. Gunakan kemasan tahan lembap, hitung retur dan cek umur piutang.",
+    "action_en": "Pilot designed furniture with regional buyers. Use moisture-resistant packaging and price in returns and receivable days."
+  },
+  {
+    "market": "682",
+    "hs6": "090111",
+    "base_duty_pct": 0,
+    "gate": false,
+    "risk_flags": [
+      "food-clearance",
+      "route"
+    ],
+    "sources": [
+      "SA09",
+      "SA_FOOD",
+      "OECD_RISK",
+      "BPS_ESTATE"
+    ],
+    "access_id": "090111000000 bea 0%. Importir terdaftar di Ghad dan pemrosesan melalui Fasah. Kategori risiko kredit ekspor OECD 2.",
+    "access_en": "Tariff line 090111000000 is duty-free. Importers register in Ghad and clear through Fasah. OECD export-credit risk category 2.",
+    "action_id": "Uji lot kopi terpilih dengan roaster, tagih dengan termin terbatas sampai rekam bayar terbentuk dan bandingkan biaya pelabuhan.",
+    "action_en": "Pilot selected lots with roasters, limit credit until the payment record is established, and compare port costs."
+  },
+  {
+    "market": "842",
+    "hs6": "030617",
+    "base_duty_pct": 0,
+    "gate": true,
+    "risk_flags": [
+      "restricted-certification",
+      "trade-remedy",
+      "cold-chain"
+    ],
+    "sources": [
+      "US_HTS",
+      "US301",
+      "US_FDA",
+      "US_AD",
+      "US_REV"
+    ],
+    "access_id": "0306.17.00 MFN bebas. Cek tambahan Section 301 Indonesia 10% dan pengecualiannya. Orde AD memakai tarif menurut eksportir. FDA mengatur sertifikasi tertentu untuk Jawa dan Lampung.",
+    "access_en": "Tariff line 0306.17.00 is MFN-free. Check Indonesia’s 10% Section 301 duty and exclusions. The AD order uses exporter-specific rates. FDA imposes certification for specified products from Java and Lampung.",
+    "action_id": "Tunda ekspansi fasilitas atau lot tanpa bukti FDA, tarif broker dan marjin. Pertahankan pesanan yang patuh dan lolos biaya. Uji pembeli di Jepang.",
+    "action_en": "Defer expansion from facilities or lots lacking FDA evidence, a broker duty quote and viable margin. Retain compliant, viable orders and test Japanese buyers."
+  },
+  {
+    "market": "826",
+    "hs6": "640411",
+    "base_duty_pct": null,
+    "gate": true,
+    "risk_flags": [
+      "lost-preference",
+      "margin"
+    ],
+    "sources": [
+      "UK64",
+      "UK27",
+      "UK_COST"
+    ],
+    "access_id": "DCTS untuk alas kaki ditangguhkan sejak 1 Januari 2026. Tarif UKGT alas kaki dapat mencapai 16%. Tarif pasti per subpos perlu dikonfirmasi. Kelulusan negara berlaku 1 Januari 2027.",
+    "access_en": "Footwear DCTS preferences were suspended on 1 January 2026. Footwear duties can reach 16% under the UKGT. Confirm the exact code rate. Country-wide graduation starts on 1 January 2027.",
+    "action_id": "Tunda kontrak baru berharga lama hingga biaya tiba dihitung ulang. Pertahankan kontrak yang layak, dan bandingkan penggantian order di Kanada.",
+    "action_en": "Defer new orders priced at old terms until landed cost is recalculated. Keep viable contracts and benchmark replacement orders in Canada."
+  },
+  {
+    "market": "528",
+    "hs6": "180400",
+    "base_duty_pct": 7.7,
+    "gate": false,
+    "risk_flags": [
+      "traceability",
+      "re-export-hub"
+    ],
+    "sources": [
+      "EU18",
+      "EU_CBI",
+      "EUDR",
+      "CEPA"
+    ],
+    "access_id": "Gunakan MFN 7,7% sebagai acuan dan verifikasi preferensi berdasarkan asal dan tanggal masuk. Penuhi EUDR. Angka impor mencakup distribusi kawasan.",
+    "access_en": "Use 7.7% MFN as the benchmark and verify any preference by origin and entry date. Meet EUDR requirements. Imports include regional distribution.",
+    "action_id": "Pertahankan pembeli Rotterdam dan minta data tujuan akhir. Tambah pembeli pengolah untuk mengurangi ketergantungan pada saluran distribusi.",
+    "action_en": "Retain Rotterdam buyers and request end-market information. Add processor customers to reduce distribution-channel exposure."
+  }
+]

@@ -1,0 +1,14 @@
+key,v2_value,v3_check,unit,source
+merchandise_balance_2025,41142.7,41142.7,USD million,BPS_M6
+merchandise_balance_ytd_2025,35918.7,35918.7,USD million,BPS_OCT
+merchandise_balance_ytd_2026,12260.0,12260.0,USD million,BPS_OCT
+exports_ytd_growth,6.56,6.559324028022889,%,BPS_OCT
+imports_ytd_growth,19.71,19.71010844267582,%,BPS_OCT
+net_export_2025,0.74,0.74,percentage points,GDP_BRS
+net_export_2025Q3,2.15,2.15,percentage points,GDP_Q3_2025
+net_export_2026Q3,-0.28,-0.28,percentage points,GDP_Q3
+ict_balance_q2_2026,-626.0,-626.0,USD million,BI_SERV
+rank_matches_hs2_X,10.0,10.0,ranks,CT_HS
+rank_matches_partner_X,10.0,10.0,ranks,CT_PARTNER
+rank_matches_hs2_M,10.0,10.0,ranks,CT_HS
+rank_matches_partner_M,10.0,10.0,ranks,CT_PARTNER

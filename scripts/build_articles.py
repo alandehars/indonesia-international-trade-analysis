@@ -2,6 +2,7 @@
 import json
 import os
 import re
+from textwrap import shorten
 from pathlib import Path
 
 from docx import Document
@@ -91,8 +92,9 @@ def xml_text(parent, label):
 
 
 class Footnotes:
-    def __init__(self, doc, sources):
+    def __init__(self, doc, sources, compact=False):
         self.sources = sources
+        self.compact = compact
         self.used = set()
         self.count = 0
         self.xml = make_node("footnotes")
@@ -127,6 +129,12 @@ class Footnotes:
         p.append(r)
         for index, key in enumerate(dict.fromkeys(keys)):
             author, release, title, locator, url = self.sources[key]
+            if self.compact:
+                xml_text(p, " " if index == 0 else " · ")
+                label = shorten(title, width=49, placeholder="…")
+                hyperlink(p, self.part, (label if label != "…" else title) + f" ({release[:4]})", url)
+                self.used.add(key)
+                continue
             if key in self.used:
                 author = ("BPS" if author == "Badan Pusat Statistik" else author)
                 title = {

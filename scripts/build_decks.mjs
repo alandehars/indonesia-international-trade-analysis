@@ -3,11 +3,11 @@ import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { randomUUID } from "node:crypto";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { deckContent } from "./content/deck_content.mjs";
-
 const project = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
+const isV3 = process.env.TRADE_EDITION === "v3";
+const { deckContent } = await import(isV3 ? "./v3/deck_content.mjs" : "./content/deck_content.mjs");
 const outputDir = process.env.TRADE_OUTPUT_DIR ?? path.join(project, "deliverables");
-const staging = path.join(project, ".research", "build");
+const staging = path.join(project, ".research", ...(isV3 ? ["v3", "build"] : ["build"]));
 const modules = process.env.RUNTIME_NODE_MODULES;
 const skillDir = process.env.PRESENTATION_SKILL_DIR;
 const python = process.env.RUNTIME_PYTHON;
@@ -71,7 +71,7 @@ function renderCover(slide, spec, photo, lang) {
     { fontSize: "49pt", color: colors.white, bold: true });
   text(slide, "Subtitle", spec.s, bounds(67, 438, 485, 84),
     { fontSize: "20pt", color: colors.mint });
-  text(slide, "Data cutoff", lang === "id" ? "Batas data 8 Desember 2026" : "Data cutoff 8 December 2026",
+  text(slide, "Data cutoff", spec.cutoff ?? (lang === "id" ? "Batas data 8 Desember 2026" : "Data cutoff 8 December 2026"),
     bounds(67, 611, 464, 32), { fontSize: "13pt", color: colors.mint, italic: true });
 }
 
@@ -100,7 +100,7 @@ function makeTable(slide, spec) {
     for (let j = 0; j < widths.length; j++) {
       const cell = table.getCell(i, j);
       cell.fill = i === 0 ? colors.cover : i % 2 ? colors.pale : colors.white;
-      const leftColumn = widths.length === 5 ? j === 1 : j === 0;
+      const leftColumn = spec.leftColumns ? spec.leftColumns.includes(j) : widths.length === 5 ? j === 1 : j === 0;
       cell.text.style = { typeface: font, fontSize: `${size}pt`, color: i === 0 ? colors.white : colors.ink,
         bold: i === 0, alignment: leftColumn ? "left" : "right", verticalAlignment: "middle" };
     }
@@ -163,7 +163,8 @@ function sourcesText(keys, sources) {
 }
 
 async function saveDeck(lang, facts, sources, photo) {
-  const filename = lang === "id" ? "Perdagangan_Internasional_Indonesia_ID.pptx" : "Indonesia_International_Trade_EN.pptx";
+  const stem = lang === "id" ? "Perdagangan_Internasional_Indonesia_ID" : "Indonesia_International_Trade_EN";
+  const filename = stem + (isV3 ? "_V3" : "") + ".pptx";
   const p = Presentation.create({ slideSize: { width: 1280, height: 720 } });
   const layouts = makeLayouts(p);
   const specs = deckContent(lang, facts);
@@ -222,7 +223,7 @@ async function saveDeck(lang, facts, sources, photo) {
     layoutValidatorPath: path.join(skillDir, "container_tools", "inspect_presentation_layout_geometry.py"),
     layoutArgs: ["--expected-slide-size-emu", "12192000,6858000",
       ...tables.flatMap(slide => ["--require-native-table-slide", String(slide)])],
-    requestedContentSlideCount: 23, maxTotalSlideCount: 24,
+    requestedContentSlideCount: isV3 ? specs.length - 1 : 23, maxTotalSlideCount: isV3 ? specs.length : 24,
     requiredNativeTableOwnerSlides: tables, requiredNativeChartOwnerSlides: charts,
     fontPolicy: { basis: "design", families: [font] },
     verifyArtifactToolImport: true,
@@ -234,6 +235,7 @@ async function saveDeck(lang, facts, sources, photo) {
 await fs.mkdir(outputDir, { recursive: true });
 const facts = JSON.parse(await fs.readFile(path.join(staging, "facts.json"), "utf-8"));
 const sources = JSON.parse(await fs.readFile(path.join(project, "data", "sources.json"), "utf-8"));
+if (isV3) Object.assign(sources, JSON.parse(await fs.readFile(path.join(project, "data", "v3", "sources.json"), "utf-8")));
 const original = await fs.readFile(path.join(project, "data", "assets", "tanjung-priok-2006.jpg"));
 const photo = original.buffer.slice(original.byteOffset, original.byteOffset + original.byteLength);
 for (const lang of process.argv.length > 2 ? process.argv.slice(2) : ["id", "en"]) {

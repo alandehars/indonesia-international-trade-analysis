@@ -1,0 +1,26 @@
+{
+  "as_of": "2026-12-10",
+  "timezone": "Asia/Jakarta",
+  "production": [
+    {"source": "FARM26", "indicator": "coffee", "period": "2024", "metric_tonnes": 813350, "status": "ministry report"},
+    {"source": "FARM26", "indicator": "coffee", "period": "2025", "metric_tonnes": 784080, "status": "ministry report"},
+    {"source": "FARM26", "indicator": "cocoa", "period": "2024", "metric_tonnes": 617110, "status": "ministry report"},
+    {"source": "FARM26", "indicator": "cocoa", "period": "2025", "metric_tonnes": 630600, "status": "ministry report"},
+    {"source": "KKP26", "indicator": "aquaculture shrimp", "period": "2024", "metric_tonnes": 958464, "status": "published"},
+    {"source": "KKP26", "indicator": "aquaculture shrimp", "period": "2025", "metric_tonnes": 1130171, "status": "provisional"}
+  ],
+  "vk": {
+    "period": "2026-01/09",
+    "source": "BKPM26",
+    "downstream_idr_tn": 480,
+    "downstream_growth_pct": 11.3,
+    "downstream_share_pct": 31.2,
+    "minerals_idr_tn": 335.1,
+    "nickel_idr_tn": 118.9
+  },
+  "currency_scenario": {
+    "depreciation_pct": 5,
+    "imported_cost_share_pct": 30,
+    "first_round_unit_cost_pct": 1.5
+  }
+}
